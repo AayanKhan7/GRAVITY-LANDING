@@ -1,0 +1,200 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Montserrat:wght@300;400;600&display=swap');
+
+/* ===== GLOBAL RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  background: #000;
+  overflow: hidden;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* ===== 3D CANVAS ===== */
+.canvas-container {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+}
+
+/* ===== UI OVERLAY ===== */
+.content-container {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===== NAVBAR (MATCHES SCREENSHOT) ===== */
+.navbar {
+  display: flex;
+  justify-content: center;
+  padding-top: 1.8rem;
+  pointer-events: auto;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2.2rem;
+  list-style: none;
+
+  /* 🔥 NO GLASS BACKGROUND */
+  background: transparent;
+  border: none;
+  backdrop-filter: none;
+
+  padding: 0;
+  align-items: center;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-size: 0.85rem;
+  letter-spacing: 0.22em;
+  font-weight: 600;
+
+  /* Subtle readability */
+  text-shadow: 0 0 10px rgba(0,0,0,0.9);
+}
+
+.nav-links a:hover {
+  color: #9bbcff;
+}
+
+/* REGISTER BUTTON — OUTLINED */
+.nav-links button {
+  background: transparent;
+  color: white;
+  border: 1px solid rgba(255,255,255,0.7);
+  padding: 0.6rem 1.8rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.nav-links button:hover {
+  background: white;
+  color: black;
+}
+
+/* ===== HERO SECTION ===== */
+#hero {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  /* Position in center space */
+  padding-bottom: 18vh;
+  pointer-events: auto;
+}
+
+.hero-overlay {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-content {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===== HERO TITLE (SCREENSHOT MATCH) ===== */
+.hero-title {
+  font-family: 'Cinzel', serif;
+  font-size: clamp(3.8rem, 8vw, 7rem);
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  color: #eef3ff;
+  text-shadow:
+    0 0 18px rgba(160,190,255,0.45),
+    0 0 45px rgba(120,160,255,0.25);
+  margin: 0 0 0.6rem 0;
+  z-index: 20;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 2rem;
+  margin-top: 2rem;
+  pointer-events: auto;
+}
+
+.hero-btn {
+  padding: 0.75rem 2rem;
+  border-radius: 999px;
+  border: none;
+  font-size: 0.9rem;
+  letter-spacing: 0.15em;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+}
+
+.hero-btn.primary {
+  background: rgba(77, 178, 255, 0.2);
+  color: white;
+  border: 1px solid rgba(77, 178, 255, 0.6);
+}
+
+.hero-btn.primary:hover {
+  background: rgba(77, 178, 255, 0.4);
+  box-shadow: 0 0 15px rgba(77, 178, 255, 0.6);
+}
+
+.hero-btn.secondary {
+  background: transparent;
+  color: white;
+  border: 1px solid white;
+}
+
+.hero-btn.secondary:hover {
+  background: white;
+  color: black;
+}
+
+/* ===== HERO SUBTITLE ===== */
+.hero-subtitle {
+  font-size: 1.05rem;
+  letter-spacing: 0.35em;
+  color: rgba(255,255,255,0.75);
+  text-transform: uppercase;
+
+  text-shadow:
+    0 0 8px rgba(0,0,0,0.8);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 3rem;
+    letter-spacing: 0.14em;
+  }
+
+  .hero-subtitle {
+    font-size: 0.85rem;
+  }
+
+  .nav-links {
+    gap: 1.5rem;
+  }
+}

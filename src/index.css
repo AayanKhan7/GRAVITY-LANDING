@@ -1,0 +1,59 @@
+/* =========================================================
+   Global Reset (Safe for 3D + UI Overlay)
+   ========================================================= */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* =========================================================
+   Fullscreen foundation
+   ========================================================= */
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  background: #000;
+  overflow: hidden;
+}
+
+/* =========================================================
+   Base typography & rendering
+   ========================================================= */
+
+body {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* =========================================================
+   Neutral defaults (no Vite demo styles)
+   ========================================================= */
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* =========================================================
+   Lock dark theme (prevents light flash)
+   ========================================================= */
+
+:root {
+  color-scheme: dark;
+}
